@@ -1,0 +1,277 @@
+.
+├── 10upgradtion featuers implement plans.md
+├── README.md
+├── approve-github.cjs
+├── codebase_tree.txt
+├── convert_logos.cjs
+├── convert_logos.js
+├── copilot-bridge
+│   ├── README.md
+│   ├── data
+│   │   └── bridge.db
+│   ├── docker-compose.yml
+│   ├── fly.toml
+│   ├── render.yaml
+│   ├── server
+│   │   ├── Dockerfile
+│   │   ├── bridge.db
+│   │   ├── main.py
+│   │   ├── requirements.txt
+│   │   ├── static
+│   │   │   └── index.html
+│   │   ├── test_api.py
+│   │   ├── test_copilot_api.py
+│   │   ├── test_main.py
+│   │   └── test_stream.py
+│   ├── test_key.py
+│   └── vercel.json
+├── copilot_marketing_copy.md
+├── create_sample_pdf.cjs
+├── eslint.config.js
+├── extract_playground.py
+├── extract_test_book.pdf
+├── filter_tools.cjs
+├── find_hooks.py
+├── fix_main.py
+├── futearupcomingtools.md
+├── generate_extract_test_pdf.py
+├── generate_test_pdf.py
+├── get_copilot_token.py
+├── github&gooleauth2.0
+│   ├── Screenshot From 2026-06-05 16-23-13.png
+│   ├── Screenshot From 2026-06-05 16-25-05.png
+│   ├── Screenshot From 2026-06-05 16-25-17.png
+│   └── Screenshot From 2026-06-05 16-44-21.png
+├── index.html
+├── markdown_test.pdf
+├── osd.traineddata
+├── package-lock.json
+├── package.json
+├── packages
+│   └── fluxtools-copilot-sdk
+│       ├── README.md
+│       ├── index.js
+│       └── package.json
+├── parse_tools.cjs
+├── patch_app.py
+├── patch_app2.py
+├── patch_dashboard.py
+├── patch_dashboard_padding.py
+├── patch_dashboard_ui.py
+├── patch_flux.py
+├── patch_input_tooltips.py
+├── patch_main.py
+├── patch_model_selection.py
+├── patch_models_backend.py
+├── patch_project_model_dropdown.py
+├── patch_projects.py
+├── patch_script.py
+├── patch_sidebar_collapse.py
+├── patch_sidebar_tooltips.py
+├── patch_tasks12.py
+├── patch_title.py
+├── public
+│   ├── favicon.svg
+│   ├── icons.svg
+│   ├── pdf.js
+│   ├── pdf.min.js
+│   ├── pdf.worker.min.js
+│   ├── pdf.worker.min.mjs
+│   ├── qr-logos
+│   │   ├── amazon.svg
+│   │   ├── facebook.svg
+│   │   ├── fedex.svg
+│   │   ├── fiverr.svg
+│   │   ├── instagram.svg
+│   │   ├── kfc.svg
+│   │   ├── mcdonalds.svg
+│   │   ├── snapchat.svg
+│   │   ├── starbucks.svg
+│   │   ├── whatsapp.svg
+│   │   └── youtube.svg
+│   ├── qr-samples
+│   │   ├── 2432e7b96acf17bf292b64969f58d6e8.jpg
+│   │   ├── 27246821-646e4aae2256f.jpg
+│   │   ├── 886743d3807ae20076d4a8007dd81cde.jpg
+│   │   ├── barkoder-datasheet.png
+│   │   ├── do-custom-and-creative-qr-code-design-qr-code-generator-with-logo.jpeg
+│   │   ├── download (1).jpeg
+│   │   ├── download.jpeg
+│   │   ├── i-built-a-unique-qr-code-generator-that-lets-your-image-v0-ly86vs17s5qe1.webp
+│   │   ├── images.jpeg
+│   │   ├── images.png
+│   │   ├── qr-code-other-shape-instagram-youtube-spotify.webp
+│   │   ├── qrcode_tcea.org-1.webp
+│   │   └── template-11.webp
+│   ├── robots.txt
+│   └── sitemap.xml
+├── qrsampleimage
+│   ├── 2432e7b96acf17bf292b64969f58d6e8.jpg
+│   ├── 27246821-646e4aae2256f.jpg
+│   ├── 886743d3807ae20076d4a8007dd81cde.jpg
+│   ├── barkoder-datasheet.png
+│   ├── do-custom-and-creative-qr-code-design-qr-code-generator-with-logo.jpeg
+│   ├── download (1).jpeg
+│   ├── download.jpeg
+│   ├── i-built-a-unique-qr-code-generator-that-lets-your-image-v0-ly86vs17s5qe1.webp
+│   ├── images.jpeg
+│   ├── images.png
+│   ├── qr-code-other-shape-instagram-youtube-spotify.webp
+│   ├── qrcode_tcea.org-1.webp
+│   └── template-11.webp
+├── rewrite_playground.py
+├── sample.pdf
+├── scanned_test.pdf
+├── scratch_markdown.js
+├── scripts
+│   └── generate-sitemap.js
+├── server
+│   └── server.js
+├── src
+│   ├── App.jsx
+│   ├── assets
+│   │   ├── bg_dark.png
+│   │   ├── bg_light.png
+│   │   ├── cta_dark.png
+│   │   ├── cta_light.png
+│   │   ├── hero.png
+│   │   └── vite.svg
+│   ├── components
+│   │   ├── common
+│   │   │   ├── CustomSelect.jsx
+│   │   │   ├── FileDropZone.jsx
+│   │   │   ├── FullScreenViewer.jsx
+│   │   │   ├── Logo.jsx
+│   │   │   ├── OutputFilename.jsx
+│   │   │   ├── PageThumbnail.jsx
+│   │   │   ├── PdfPreview.jsx
+│   │   │   ├── SearchBar.jsx
+│   │   │   ├── ToolCard.jsx
+│   │   │   └── ToolLayout.jsx
+│   │   ├── copilot
+│   │   │   ├── AdminLogin.jsx
+│   │   │   ├── AdminPanel.jsx
+│   │   │   ├── ArtifactRenderer.jsx
+│   │   │   ├── ChatInput.jsx
+│   │   │   ├── ChatMessage.jsx
+│   │   │   ├── ChatsView.jsx
+│   │   │   ├── CopilotDashboard.jsx
+│   │   │   ├── CopilotDashboard.jsx.bak
+│   │   │   ├── CustomizeView.jsx
+│   │   │   ├── ModelSelector.jsx
+│   │   │   ├── ProjectsView.jsx
+│   │   │   └── Sidebar.jsx
+│   │   ├── layout
+│   │   │   ├── Footer.jsx
+│   │   │   ├── Header.jsx
+│   │   │   └── MobileNav.jsx
+│   │   └── ui
+│   │       └── ConfirmModal.jsx
+│   ├── context
+│   │   ├── FileCacheContext.jsx
+│   │   ├── SubscriptionContext.jsx
+│   │   └── ThemeContext.jsx
+│   ├── data
+│   │   ├── toolsRegistry.js
+│   │   └── upcomingTools.json
+│   ├── index.css
+│   ├── main.jsx
+│   ├── pages
+│   │   ├── About.jsx
+│   │   ├── AllTools.jsx
+│   │   ├── CategoryPage.jsx
+│   │   ├── ClaudePlayground.css
+│   │   ├── ClaudePlayground.jsx
+│   │   ├── ComingSoon.jsx
+│   │   ├── CopilotBridge.jsx
+│   │   ├── HistoryPage.jsx
+│   │   ├── Home.jsx
+│   │   ├── NotFound.jsx
+│   │   ├── Pricing.jsx
+│   │   ├── PrivacyPolicy.jsx
+│   │   └── Terms.jsx
+│   ├── tools
+│   │   ├── calculators
+│   │   │   ├── AgeCalculator.jsx
+│   │   │   ├── KundliStudio.jsx
+│   │   │   ├── PasswordGenerator.jsx
+│   │   │   ├── PercentageCalculator.jsx
+│   │   │   ├── QrCodeGenerator.jsx
+│   │   │   ├── UnitConverter.jsx
+│   │   │   ├── astrologyData.js
+│   │   │   ├── qrLogos.js
+│   │   │   ├── qrLogos.json
+│   │   │   └── qrTemplatesData.js
+│   │   ├── converters
+│   │   │   ├── CsvJsonConverter.jsx
+│   │   │   └── MarkdownHtml.jsx
+│   │   ├── developer
+│   │   │   ├── Base64Tool.jsx
+│   │   │   ├── CodeMinifier.jsx
+│   │   │   ├── ColorPicker.jsx
+│   │   │   ├── GradientGenerator.jsx
+│   │   │   ├── JsonFormatter.jsx
+│   │   │   └── RegexTester.jsx
+│   │   ├── image
+│   │   │   ├── BatchImageProcessor.jsx
+│   │   │   ├── BgRemover.jsx
+│   │   │   ├── ImageCompressor.jsx
+│   │   │   ├── ImageConverter.jsx
+│   │   │   ├── ImageCropper.jsx
+│   │   │   ├── ImageResizer.jsx
+│   │   │   └── ImageToBase64.jsx
+│   │   ├── pdf
+│   │   │   ├── AddPageNumbers.jsx
+│   │   │   ├── AddWatermark.jsx
+│   │   │   ├── ComparePdf.jsx
+│   │   │   ├── CompressPdf.jsx
+│   │   │   ├── CropPdf.jsx
+│   │   │   ├── EditPdf.jsx
+│   │   │   ├── ExtractPages.jsx
+│   │   │   ├── HtmlToPdf.jsx
+│   │   │   ├── JpgToPdf.jsx
+│   │   │   ├── MergePdf.jsx
+│   │   │   ├── OcrPdf.jsx
+│   │   │   ├── OrganizePdf.jsx
+│   │   │   ├── PdfToJpg.jsx
+│   │   │   ├── PdfToMarkdown.jsx
+│   │   │   ├── PdfToText.jsx
+│   │   │   ├── PdfToWord.jsx
+│   │   │   ├── ProtectPdf.jsx
+│   │   │   ├── RemovePages.jsx
+│   │   │   ├── RotatePdf.jsx
+│   │   │   ├── ScanToPdf.jsx
+│   │   │   ├── SignPdf.jsx
+│   │   │   ├── SplitPdf.jsx
+│   │   │   ├── UnlockPdf.jsx
+│   │   │   └── templates.js
+│   │   └── text
+│   │       ├── CaseConverter.jsx
+│   │       ├── FindReplace.jsx
+│   │       ├── LoremIpsum.jsx
+│   │       ├── TextDiff.jsx
+│   │       ├── TextToSpeech.jsx
+│   │       └── WordCounter.jsx
+│   └── utils
+│       ├── colorUtils.js
+│       ├── fileHelpers.js
+│       ├── historyManager.js
+│       └── pdfjs.js
+├── tesseract_osd_test.cjs
+├── tesseract_osd_test.js
+├── test_arena.py
+├── test_atob.js
+├── test_copilot.py
+├── test_data_url.js
+├── test_decode.js
+├── test_fetch.mjs
+├── test_get_models.py
+├── test_headless.py
+├── test_models.py
+├── test_parse.mjs
+├── test_sandbox.js
+├── test_stream.py
+├── update_claude_playground.py
+└── vite.config.js
+
+32 directories, 243 files

@@ -1,0 +1,99 @@
+# Public release exclusions only. These rules do not delete local/deployed files.
+# Git ignores do not untrack files committed earlier: inspect git ls-files before pushing.
+
+# Private environment files at every depth; keep reviewed empty templates only.
+.env
+.env.*
+!.env.example
+!.env.template
+*.env
+
+# Local databases and SQLite sidecars / database dumps
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.sql
+*.sql.gz
+*.dump
+*.rdb
+
+# Runtime auth state, user records and uploads (not src/data or src/assets)
+.runtime/
+/copilot-bridge/data/
+/data/
+/server/data/
+/server/uploads/
+/uploads/
+/user-data/
+/copilot-bridge/server/uploads/
+/copilot-bridge/server/data/
+.copilot/
+.config/github-copilot/
+credentials.json
+client_secret*.json
+client_secrets*.json
+oauth_tokens.json
+token_cache.json
+tokens.json
+hosts.json
+apps.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated dependencies, builds, cache, logs and local backups
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+dist/
+coverage/
+.vite/
+.cache/
+*.log
+*.bak
+*.zip
+*.tar
+*.tar.gz
+.DS_Store
+Thumbs.db
+
+# Manual review is still required for hardcoded secrets and private sample content.
+# Public VITE_* settings are embedded in frontend builds: NEVER put client secrets there.
+
+# Private guest recovery and reversible local patches
+.local-guest-backups/
+.local-test/
+fluxtools-guest-recovery*.json
+
+# Private configuration and generated files
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+node_modules/
+node_modules.downloaded-backup-*/
+.venv/
+venv/
+.local-test/
+.local-guest-backups/
+__pycache__/
+dist/
+data/
+*.db
+*.db-*
+*.sqlite*
+*.bak
+*.log
+fluxtools-guest-recovery*.json
+fluxtools-local-guest-patch*
+fluxtools-release-security-fix*
+
+/github&gooleauth2.0/

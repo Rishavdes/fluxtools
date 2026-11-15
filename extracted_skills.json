@@ -1,0 +1,6402 @@
+[
+  {
+    "name": "Store Event Handlers in Refs",
+    "content": "",
+    "tags": [
+      "advanced",
+      "hooks",
+      "refs"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "useLatest for Stable Callback Refs",
+    "content": "",
+    "tags": [
+      "advanced",
+      "hooks",
+      "useLatest"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "agent-browser",
+    "content": "",
+    "tags": [
+      "browser automation",
+      "web scraping",
+      "web testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "agent-development",
+    "content": "",
+    "tags": [
+      "AI agents",
+      "Claude AI",
+      "agent development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ai-sdk-core",
+    "content": "",
+    "tags": [
+      "AI SDK",
+      "Vercel AI",
+      "backend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ai-sdk-ui",
+    "content": "",
+    "tags": [
+      "ai sdk",
+      "react",
+      "next.js"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "anki-connect",
+    "content": "",
+    "tags": [
+      "Anki",
+      "flashcards",
+      "spaced repetition"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-sdk-java-v2-bedrock",
+    "content": "",
+    "tags": [
+      "aws",
+      "java",
+      "bedrock"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "humanizer",
+    "content": "",
+    "tags": [
+      "AI writing",
+      "humanize text",
+      "content editor"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "chunking-strategy",
+    "content": "",
+    "tags": [
+      "RAG",
+      "chunking",
+      "vector database"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "claude-agent-sdk",
+    "content": "",
+    "tags": [
+      "Claude",
+      "AI Agent",
+      "SDK"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "claude-api",
+    "content": "",
+    "tags": [
+      "claude",
+      "anthropic",
+      "api"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-agents",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "AI agents",
+      "SDK"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-browser-rendering",
+    "content": "",
+    "tags": [
+      "cloudflare",
+      "browser automation",
+      "puppeteer"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-mcp-server",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "MCP",
+      "AI Agents"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-vectorize",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "Vectorize",
+      "vector database"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-workers-ai",
+    "content": "",
+    "tags": [
+      "cloudflare",
+      "workers-ai",
+      "ai"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "codex",
+    "content": "",
+    "tags": [
+      "AI agent",
+      "code analysis",
+      "refactoring"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "elevenlabs-agents",
+    "content": "",
+    "tags": [
+      "ElevenLabs",
+      "voice AI",
+      "conversational AI"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "embedding-strategies",
+    "content": "",
+    "tags": [
+      "embeddings",
+      "RAG",
+      "semantic search"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "fastmcp",
+    "content": "",
+    "tags": [
+      "Python",
+      "AI Agents",
+      "MCP"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "firecrawl-scraper",
+    "content": "",
+    "tags": [
+      "web scraping",
+      "data extraction",
+      "ai agent"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "gemini",
+    "content": "",
+    "tags": [
+      "gemini cli",
+      "code review",
+      "ai agent"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "google-gemini-api",
+    "content": "",
+    "tags": [
+      "gemini",
+      "google api",
+      "ai"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "google-gemini-embeddings",
+    "content": "",
+    "tags": [
+      "gemini",
+      "embeddings",
+      "google ai"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "google-gemini-file-search",
+    "content": "",
+    "tags": [
+      "google gemini",
+      "file search",
+      "rag"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "hybrid-search-implementation",
+    "content": "",
+    "tags": [
+      "hybrid search",
+      "vector search",
+      "keyword search"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "image-gen",
+    "content": "",
+    "tags": [
+      "image generation",
+      "ai image",
+      "gemini"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "interpreting-culture-index",
+    "content": "",
+    "tags": [
+      "Culture Index",
+      "behavioral assessment",
+      "personality data"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "langchain4j-ai-services-patterns",
+    "content": "",
+    "tags": [
+      "LangChain4j",
+      "Java",
+      "AI services"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "langchain4j-mcp-server-patterns",
+    "content": "",
+    "tags": [
+      "LangChain4j",
+      "MCP",
+      "AI agents"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "langchain4j-rag-implementation-patterns",
+    "content": "",
+    "tags": [
+      "RAG",
+      "LangChain4j",
+      "AI Agents"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "langchain4j-spring-boot-integration",
+    "content": "",
+    "tags": [
+      "LangChain4j",
+      "Spring Boot",
+      "AI"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "langchain4j-tool-function-calling-patterns",
+    "content": "",
+    "tags": [
+      "langchain4j",
+      "ai agent",
+      "tool calling"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "langchain4j-vector-stores-configuration",
+    "content": "",
+    "tags": [
+      "LangChain4J",
+      "RAG",
+      "Vector Stores"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "llm-evaluation",
+    "content": "",
+    "tags": [
+      "llm",
+      "evaluation",
+      "testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "markdown-converter",
+    "content": "",
+    "tags": [
+      "markdown",
+      "document conversion",
+      "pdf to markdown"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "mcp-builder",
+    "content": "",
+    "tags": [
+      "MCP",
+      "LLM",
+      "AI Agents"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "mcp-cli-scripts",
+    "content": "",
+    "tags": [
+      "CLI",
+      "scripts",
+      "Claude Code"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "mgrep-code-search",
+    "content": "",
+    "tags": [
+      "mgrep",
+      "semantic search",
+      "code exploration"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nano-banana-pro",
+    "content": "",
+    "tags": [
+      "AI image generation",
+      "image editing",
+      "Gemini 3 Pro"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "humanizer-zh",
+    "content": "",
+    "tags": [
+      "AI editing",
+      "text humanization",
+      "Chinese writing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "openai-agents",
+    "content": "",
+    "tags": [
+      "openai",
+      "ai agents",
+      "sdk"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "openai-api",
+    "content": "",
+    "tags": [
+      "openai",
+      "api integration",
+      "ai models"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "OpenAI Apps MCP",
+    "content": "",
+    "tags": [
+      "OpenAI",
+      "ChatGPT",
+      "MCP"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "openai-assistants",
+    "content": "",
+    "tags": [
+      "OpenAI",
+      "Assistants API",
+      "legacy code"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "openai-responses",
+    "content": "",
+    "tags": [
+      "OpenAI",
+      "AI Agent",
+      "API"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "perplexity",
+    "content": "",
+    "tags": [
+      "Perplexity",
+      "web search",
+      "AI research"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "plugin-forge",
+    "content": "",
+    "tags": [
+      "plugin development",
+      "claude code",
+      "ai agents"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "prompt-engineering",
+    "content": "",
+    "tags": [
+      "prompting",
+      "LLM",
+      "AI"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "prompt-engineering-patterns",
+    "content": "",
+    "tags": [
+      "LLM",
+      "AI",
+      "prompt design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "prompt-lookup",
+    "content": "",
+    "tags": [
+      "prompts",
+      "AI agents",
+      "prompt engineering"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "promptify",
+    "content": "",
+    "tags": [
+      "prompt engineering",
+      "ai",
+      "llm"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "qdrant-vector-database-integration",
+    "content": "",
+    "tags": [
+      "qdrant",
+      "vector database",
+      "langchain4j"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "rag-implementation",
+    "content": "",
+    "tags": [
+      "RAG",
+      "AI",
+      "LLM"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "rag-implementation",
+    "content": "",
+    "tags": [
+      "RAG",
+      "LLM",
+      "vector database"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "similarity-search-patterns",
+    "content": "",
+    "tags": [
+      "vector search",
+      "semantic search",
+      "nearest neighbor"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "skill-creator",
+    "content": "",
+    "tags": [
+      "skill development",
+      "ai agent",
+      "claude"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "skill-creator",
+    "content": "",
+    "tags": [
+      "skill development",
+      "ai agent",
+      "claude"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "skill-judge",
+    "content": "",
+    "tags": [
+      "agent skills",
+      "skill design",
+      "AI evaluation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "skill-lookup",
+    "content": "",
+    "tags": [
+      "AI agent",
+      "skills management",
+      "Claude Code"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "[TODO: lowercase-hyphen-case-name]",
+    "content": "",
+    "tags": [
+      "template",
+      "skill development",
+      "agent"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-ai-mcp-server-patterns",
+    "content": "",
+    "tags": [
+      "Spring AI",
+      "MCP",
+      "Model Context Protocol"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "sub-agent-patterns",
+    "content": "",
+    "tags": [
+      "AI agents",
+      "Claude Code",
+      "sub-agents"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "tavily",
+    "content": "",
+    "tags": [
+      "web search",
+      "api integration",
+      "ai agent"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ts-agent-sdk",
+    "content": "",
+    "tags": [
+      "TypeScript",
+      "AI agents",
+      "SDK generation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "using-superpowers",
+    "content": "",
+    "tags": [
+      "AI assistant",
+      "skill invocation",
+      "workflow management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "vector-index-tuning",
+    "content": "",
+    "tags": [
+      "vector index",
+      "HNSW",
+      "quantization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Browser Use Agent",
+    "content": "",
+    "tags": [
+      "automation",
+      "browser-automation",
+      "llm"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Web Search Skill",
+    "content": "",
+    "tags": [
+      "automation",
+      "research",
+      "scraping"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Mgrep Semantic Search",
+    "content": "",
+    "tags": [
+      "search",
+      "semantic",
+      "indexing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Scientific Brainstorming",
+    "content": "",
+    "tags": [
+      "research",
+      "ideation",
+      "scientific-method"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Prompt Engineer",
+    "content": "",
+    "tags": [
+      "llm",
+      "prompt-engineering",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Codex CLI Bridge",
+    "content": "",
+    "tags": [
+      "ai-agents",
+      "codex",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "OpenAI Whisper CLI",
+    "content": "",
+    "tags": [
+      "whisper",
+      "audio",
+      "transcription"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ClawHub",
+    "content": "",
+    "tags": [
+      "ai",
+      "package-manager",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Skill Development for Claude Code",
+    "content": "",
+    "tags": [
+      "claude-code",
+      "plugin-development",
+      "agent-orchestration"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Crawl4AI",
+    "content": "",
+    "tags": [
+      "scraping",
+      "automation",
+      "llm-ops"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "api-design-principles",
+    "content": "",
+    "tags": [
+      "API",
+      "REST",
+      "GraphQL"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "architecture-decision-records",
+    "content": "",
+    "tags": [
+      "ADR",
+      "architecture",
+      "technical documentation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "architecture-patterns",
+    "content": "",
+    "tags": [
+      "architecture",
+      "clean architecture",
+      "hexagonal architecture"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "c4-architecture",
+    "content": "",
+    "tags": [
+      "c4 model",
+      "architecture",
+      "mermaid"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cqrs-implementation",
+    "content": "",
+    "tags": [
+      "CQRS",
+      "architecture patterns",
+      "event sourcing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "design-system-patterns",
+    "content": "",
+    "tags": [
+      "design system",
+      "design tokens",
+      "theming"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "error-handling-patterns",
+    "content": "",
+    "tags": [
+      "error handling",
+      "exceptions",
+      "result types"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "event-store-design",
+    "content": "",
+    "tags": [
+      "event sourcing",
+      "event store",
+      "architecture"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "excalidraw",
+    "content": "",
+    "tags": [
+      "excalidraw",
+      "diagrams",
+      "architecture"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "godot-gdscript-patterns",
+    "content": "",
+    "tags": [
+      "Godot",
+      "GDScript",
+      "game development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nestjs-best-practices",
+    "content": "",
+    "tags": [
+      "NestJS",
+      "TypeScript",
+      "Backend Development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "langchain-architecture",
+    "content": "",
+    "tags": [
+      "LangChain",
+      "LangGraph",
+      "LLM agents"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "linkerd-patterns",
+    "content": "",
+    "tags": [
+      "Linkerd",
+      "service mesh",
+      "Kubernetes"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "microservices-patterns",
+    "content": "",
+    "tags": [
+      "microservices",
+      "architecture",
+      "distributed systems"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "monorepo-management",
+    "content": "",
+    "tags": [
+      "monorepo",
+      "turborepo",
+      "nx"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "multi-cloud-architecture",
+    "content": "",
+    "tags": [
+      "multi-cloud",
+      "aws",
+      "azure"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nx-workspace-patterns",
+    "content": "",
+    "tags": [
+      "Nx",
+      "monorepo",
+      "workspace management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "projection-patterns",
+    "content": "",
+    "tags": [
+      "event sourcing",
+      "CQRS",
+      "read models"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-native-architecture",
+    "content": "",
+    "tags": [
+      "React Native",
+      "Expo",
+      "Mobile Development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "reducing-entropy",
+    "content": "",
+    "tags": [
+      "codebase optimization",
+      "technical debt",
+      "refactoring"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "saga-orchestration",
+    "content": "",
+    "tags": [
+      "distributed systems",
+      "microservices",
+      "transaction management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-event-driven-patterns",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "Event-Driven Architecture",
+      "EDA"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-saga-pattern",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "Microservices",
+      "Saga Pattern"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unity-ecs-patterns",
+    "content": "",
+    "tags": [
+      "Unity",
+      "ECS",
+      "DOTS"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Software Architecture Development",
+    "content": "",
+    "tags": [
+      "architecture",
+      "ddd",
+      "refactoring"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Architect Review",
+    "content": "",
+    "tags": [
+      "architecture",
+      "ddd",
+      "distributed-systems"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "SOLID Principles Architect",
+    "content": "",
+    "tags": [
+      "oop",
+      "refactoring",
+      "architecture"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Game Development Orchestrator",
+    "content": "",
+    "tags": [
+      "gamedev",
+      "architecture",
+      "game-loop"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Angular Expert",
+    "content": "",
+    "tags": [
+      "angular",
+      "signals",
+      "frontend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Kotlin Multiplatform Architectural Guidance",
+    "content": "",
+    "tags": [
+      "kotlin",
+      "kmp",
+      "architecture"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Unreal Engine C++ Professional",
+    "content": "",
+    "tags": [
+      "unreal",
+      "cpp",
+      "gamedev"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Create Implementation Plan",
+    "content": "",
+    "tags": [
+      "architecture",
+      "planning",
+      "workflow"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-sdk-java-v2-lambda",
+    "content": "",
+    "tags": [
+      "AWS",
+      "Lambda",
+      "Java"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-sdk-java-v2-messaging",
+    "content": "",
+    "tags": [
+      "AWS",
+      "Java",
+      "SQS"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-sdk-java-v2-s3",
+    "content": "",
+    "tags": [
+      "AWS S3",
+      "Java",
+      "AWS SDK 2.x"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "backend-to-frontend-handoff-docs",
+    "content": "",
+    "tags": [
+      "API",
+      "documentation",
+      "frontend integration"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "backtesting-frameworks",
+    "content": "",
+    "tags": [
+      "algorithmic trading",
+      "backtesting",
+      "quantitative finance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-durable-objects",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "Durable Objects",
+      "Serverless"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-queues",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "Queues",
+      "serverless"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-r2",
+    "content": "",
+    "tags": [
+      "cloudflare",
+      "r2",
+      "object storage"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-worker-base",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "Workers",
+      "Serverless"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "defi-protocol-templates",
+    "content": "",
+    "tags": [
+      "DeFi",
+      "Smart Contracts",
+      "Blockchain"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "dotnet-backend-patterns",
+    "content": "",
+    "tags": [
+      "C#",
+      ".NET",
+      "Backend Development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "elysiajs",
+    "content": "",
+    "tags": [
+      "elysia",
+      "typescript",
+      "bun"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "fastapi",
+    "content": "",
+    "tags": [
+      "FastAPI",
+      "Python",
+      "Pydantic"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "fastapi-templates",
+    "content": "",
+    "tags": [
+      "FastAPI",
+      "Python",
+      "API"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "go-concurrency-patterns",
+    "content": "",
+    "tags": [
+      "Go",
+      "Concurrency",
+      "Goroutines"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "hono-routing",
+    "content": "",
+    "tags": [
+      "Hono",
+      "web framework",
+      "routing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nestjs",
+    "content": "",
+    "tags": [
+      "NestJS",
+      "TypeScript",
+      "Drizzle ORM"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nft-standards",
+    "content": "",
+    "tags": [
+      "NFT",
+      "ERC-721",
+      "ERC-1155"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nodejs-backend-patterns",
+    "content": "",
+    "tags": [
+      "Node.js",
+      "Express.js",
+      "Fastify"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "rust-async-patterns",
+    "content": "",
+    "tags": [
+      "Rust",
+      "async",
+      "Tokio"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "snowflake-platform",
+    "content": "",
+    "tags": [
+      "Snowflake",
+      "CLI",
+      "Cortex AI"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-actuator",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "Actuator",
+      "Java"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-cache",
+    "content": "",
+    "tags": [
+      "spring boot",
+      "caching",
+      "java"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-crud-patterns",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "CRUD",
+      "REST API"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-dependency-injection",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "Dependency Injection",
+      "Java"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-resilience4j",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "Resilience4j",
+      "Fault Tolerance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-rest-api-standards",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "REST API",
+      "API Design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "vercel-blob",
+    "content": "",
+    "tags": [
+      "vercel",
+      "blob",
+      "cloud storage"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "wordpress-plugin-core",
+    "content": "",
+    "tags": [
+      "wordpress",
+      "plugin development",
+      "php"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Effective Go Mastery",
+    "content": "",
+    "tags": [
+      "golang",
+      "refactoring",
+      "code-quality"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "FastAPI Pro Agent Skill",
+    "content": "",
+    "tags": [
+      "fastapi",
+      "python",
+      "asyncio"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Data Engineering",
+    "content": "",
+    "tags": [
+      "data-engineering",
+      "spark",
+      "etl"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Minecraft Bukkit Pro",
+    "content": "",
+    "tags": [
+      "minecraft",
+      "bukkit",
+      "spigot"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Avoid Barrel File Imports",
+    "content": "",
+    "tags": [
+      "bundle",
+      "imports",
+      "tree-shaking"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Conditional Module Loading",
+    "content": "",
+    "tags": [
+      "bundle",
+      "conditional-loading",
+      "lazy-loading"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Defer Non-Critical Third-Party Libraries",
+    "content": "",
+    "tags": [
+      "bundle",
+      "third-party",
+      "analytics"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Dynamic Imports for Heavy Components",
+    "content": "",
+    "tags": [
+      "bundle",
+      "dynamic-import",
+      "code-splitting"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Preload Based on User Intent",
+    "content": "",
+    "tags": [
+      "bundle",
+      "preload",
+      "user-intent"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Deduplicate Global Event Listeners",
+    "content": "",
+    "tags": [
+      "client",
+      "swr",
+      "event-listeners"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use SWR for Automatic Deduplication",
+    "content": "",
+    "tags": [
+      "client",
+      "swr",
+      "deduplication"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "data-storytelling",
+    "content": "",
+    "tags": [
+      "data analysis",
+      "storytelling",
+      "business intelligence"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "difficult-workplace-conversations",
+    "content": "",
+    "tags": [
+      "workplace communication",
+      "conflict resolution",
+      "feedback delivery"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "email-gateway",
+    "content": "",
+    "tags": [
+      "email",
+      "email api",
+      "resend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "feedback-mastery",
+    "content": "",
+    "tags": [
+      "feedback",
+      "communication",
+      "conflict resolution"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "google-chat-api",
+    "content": "",
+    "tags": [
+      "Google Chat",
+      "API integration",
+      "chatbots"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "google-spaces-updates",
+    "content": "",
+    "tags": [
+      "google chat",
+      "google spaces",
+      "team updates"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "internal-comms",
+    "content": "",
+    "tags": [
+      "internal comms",
+      "company updates",
+      "reports"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "professional-communication",
+    "content": "",
+    "tags": [
+      "professional writing",
+      "email etiquette",
+      "team collaboration"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Slidev Presentation Framework",
+    "content": "",
+    "tags": [
+      "presentation",
+      "markdown",
+      "vue"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Meeting Minutes Agent",
+    "content": "",
+    "tags": [
+      "productivity",
+      "documentation",
+      "meeting-management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Himalaya Mail CLI",
+    "content": "",
+    "tags": [
+      "email",
+      "cli",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "algorithmic-art",
+    "content": "",
+    "tags": [
+      "generative art",
+      "algorithmic art",
+      "p5.js"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-article-illustrator",
+    "content": "",
+    "tags": [
+      "AI",
+      "illustration",
+      "content creation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-comic",
+    "content": "",
+    "tags": [
+      "comic",
+      "manga",
+      "education"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-cover-image",
+    "content": "",
+    "tags": [
+      "image generation",
+      "cover image",
+      "article visuals"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-danger-gemini-web",
+    "content": "",
+    "tags": [
+      "gemini",
+      "google gemini",
+      "image generation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-image-gen",
+    "content": "",
+    "tags": [
+      "image generation",
+      "AI",
+      "DALL-E"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-infographic",
+    "content": "",
+    "tags": [
+      "infographics",
+      "data visualization",
+      "visual content"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "canvas-design",
+    "content": "",
+    "tags": [
+      "art generation",
+      "visual design",
+      "poster design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "gpt-image-1-5",
+    "content": "",
+    "tags": [
+      "AI",
+      "image generation",
+      "image editing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "humanizer",
+    "content": "",
+    "tags": [
+      "AI writing",
+      "humanize",
+      "content editing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "meme-factory",
+    "content": "",
+    "tags": [
+      "meme",
+      "humor",
+      "visual content"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "slack-gif-creator",
+    "content": "",
+    "tags": [
+      "GIF",
+      "Slack",
+      "Animation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-animation",
+    "content": "",
+    "tags": [
+      "three.js",
+      "3d animation",
+      "webgl"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-geometry",
+    "content": "",
+    "tags": [
+      "Three.js",
+      "3D graphics",
+      "Web3D"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-postprocessing",
+    "content": "",
+    "tags": [
+      "three.js",
+      "post-processing",
+      "webgl"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-shaders",
+    "content": "",
+    "tags": [
+      "Three.js",
+      "GLSL",
+      "shaders"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ultrathink",
+    "content": "",
+    "tags": [
+      "ansi art",
+      "terminal",
+      "visual"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Algorithmic Art",
+    "content": "",
+    "tags": [
+      "generative-art",
+      "p5js",
+      "creative-coding"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Blender Toolkit",
+    "content": "",
+    "tags": [
+      "blender",
+      "3d",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Unity Developer",
+    "content": "",
+    "tags": [
+      "unity",
+      "csharp",
+      "gamedev"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "OpenSCAD Model Management",
+    "content": "",
+    "tags": [
+      "3d-printing",
+      "openscad",
+      "cad"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Motion Canvas Setup and Integration",
+    "content": "",
+    "tags": [
+      "animation",
+      "typescript",
+      "vite"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Code to Music Generation",
+    "content": "",
+    "tags": [
+      "audio",
+      "midi",
+      "synthesis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-rds-spring-boot-integration",
+    "content": "",
+    "tags": [
+      "aws",
+      "rds",
+      "spring boot"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-sdk-java-v2-dynamodb",
+    "content": "",
+    "tags": [
+      "AWS",
+      "DynamoDB",
+      "Java"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-sdk-java-v2-rds",
+    "content": "",
+    "tags": [
+      "aws",
+      "rds",
+      "java"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-d1",
+    "content": "",
+    "tags": [
+      "cloudflare",
+      "d1",
+      "database"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-hyperdrive",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "Hyperdrive",
+      "Database"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-kv",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "KV",
+      "Serverless"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "database-migration",
+    "content": "",
+    "tags": [
+      "database",
+      "migrations",
+      "ORM"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "database-schema-designer",
+    "content": "",
+    "tags": [
+      "database",
+      "schema design",
+      "SQL"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "dbt-transformation-patterns",
+    "content": "",
+    "tags": [
+      "dbt",
+      "data transformation",
+      "analytics engineering"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "drizzle-orm-d1",
+    "content": "",
+    "tags": [
+      "Drizzle",
+      "ORM",
+      "Cloudflare D1"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "neon-vercel-postgres",
+    "content": "",
+    "tags": [
+      "Neon",
+      "Vercel",
+      "PostgreSQL"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "obsidian-bases",
+    "content": "",
+    "tags": [
+      "Obsidian",
+      "Bases",
+      "YAML"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "postgresql-table-design",
+    "content": "",
+    "tags": [
+      "postgresql",
+      "database",
+      "schema design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-data-jpa",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "JPA",
+      "Database"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-data-neo4j",
+    "content": "",
+    "tags": [
+      "Spring Data",
+      "Neo4j",
+      "Graph Database"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "sql-optimization-patterns",
+    "content": "",
+    "tags": [
+      "SQL",
+      "Database",
+      "Performance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "streamlit-snowflake",
+    "content": "",
+    "tags": [
+      "Streamlit",
+      "Snowflake",
+      "Data Apps"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "vercel-kv",
+    "content": "",
+    "tags": [
+      "vercel",
+      "kv",
+      "redis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Drizzle ORM Standards",
+    "content": "",
+    "tags": [
+      "drizzle",
+      "postgresql",
+      "orm"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Qdrant Vector Search",
+    "content": "",
+    "tags": [
+      "vector-search",
+      "rag",
+      "database"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "debugging-strategies",
+    "content": "",
+    "tags": [
+      "debugging",
+      "troubleshooting",
+      "performance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "dwarf-expert",
+    "content": "",
+    "tags": [
+      "DWARF",
+      "debug info",
+      "binary analysis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ios-debugger-agent",
+    "content": "",
+    "tags": [
+      "iOS",
+      "Xcode",
+      "Simulator"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "logging-best-practices",
+    "content": "",
+    "tags": [
+      "logging",
+      "debugging",
+      "analytics"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "swiftui-performance-audit",
+    "content": "",
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "performance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "systematic-debugging",
+    "content": "",
+    "tags": [
+      "debugging",
+      "bug fixing",
+      "troubleshooting"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-sdk-java-v2-core",
+    "content": "",
+    "tags": [
+      "AWS SDK",
+      "Java",
+      "Cloud"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "bash-defensive-patterns",
+    "content": "",
+    "tags": [
+      "bash",
+      "shell scripting",
+      "devops"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "bazel-build-optimization",
+    "content": "",
+    "tags": [
+      "bazel",
+      "build-system",
+      "monorepo"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "changelog-automation",
+    "content": "",
+    "tags": [
+      "changelog",
+      "release notes",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-images",
+    "content": "",
+    "tags": [
+      "cloudflare",
+      "images",
+      "api"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cost-optimization",
+    "content": "",
+    "tags": [
+      "cloud",
+      "cost management",
+      "AWS"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "data-quality-frameworks",
+    "content": "",
+    "tags": [
+      "Great Expectations",
+      "dbt",
+      "data contracts"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "datadog-cli",
+    "content": "",
+    "tags": [
+      "Datadog",
+      "CLI",
+      "logs"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "dependency-updater",
+    "content": "",
+    "tags": [
+      "dependency management",
+      "package updates",
+      "security audit"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "dependency-upgrade",
+    "content": "",
+    "tags": [
+      "dependencies",
+      "upgrades",
+      "versioning"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "deployment-pipeline-design",
+    "content": "",
+    "tags": [
+      "ci/cd",
+      "devops",
+      "deployment"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "distributed-tracing",
+    "content": "",
+    "tags": [
+      "distributed tracing",
+      "Jaeger",
+      "Tempo"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "expo-cicd-workflows",
+    "content": "",
+    "tags": [
+      "Expo",
+      "EAS",
+      "CI/CD"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "github-actions-templates",
+    "content": "",
+    "tags": [
+      "GitHub Actions",
+      "CI/CD",
+      "DevOps"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "gitlab-ci-patterns",
+    "content": "",
+    "tags": [
+      "GitLab CI",
+      "CI/CD",
+      "DevOps"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "gitops-workflow",
+    "content": "",
+    "tags": [
+      "GitOps",
+      "Kubernetes",
+      "ArgoCD"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "grafana-dashboards",
+    "content": "",
+    "tags": [
+      "Grafana",
+      "dashboards",
+      "monitoring"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "helm-chart-scaffolding",
+    "content": "",
+    "tags": [
+      "Helm",
+      "Kubernetes",
+      "DevOps"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "hybrid-cloud-networking",
+    "content": "",
+    "tags": [
+      "cloud networking",
+      "hybrid cloud",
+      "aws"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "incident-runbook-templates",
+    "content": "",
+    "tags": [
+      "incident response",
+      "runbooks",
+      "devops"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "istio-traffic-management",
+    "content": "",
+    "tags": [
+      "Istio",
+      "Service Mesh",
+      "Kubernetes"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "k8s-manifest-generator",
+    "content": "",
+    "tags": [
+      "Kubernetes",
+      "K8s",
+      "YAML"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "on-call-handoff-patterns",
+    "content": "",
+    "tags": [
+      "on-call",
+      "handoff",
+      "incident management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "postmortem-writing",
+    "content": "",
+    "tags": [
+      "postmortem",
+      "incident response",
+      "root cause analysis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "prometheus-configuration",
+    "content": "",
+    "tags": [
+      "Prometheus",
+      "monitoring",
+      "metrics"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "service-mesh-observability",
+    "content": "",
+    "tags": [
+      "service mesh",
+      "observability",
+      "istio"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "shellcheck-configuration",
+    "content": "",
+    "tags": [
+      "shellcheck",
+      "static analysis",
+      "shell scripting"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "slo-implementation",
+    "content": "",
+    "tags": [
+      "SRE",
+      "SLO",
+      "SLI"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spark-optimization",
+    "content": "",
+    "tags": [
+      "Apache Spark",
+      "Big Data",
+      "Performance Tuning"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "terraform-module-library",
+    "content": "",
+    "tags": [
+      "Terraform",
+      "IaC",
+      "AWS"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "turborepo-caching",
+    "content": "",
+    "tags": [
+      "Turborepo",
+      "monorepo",
+      "caching"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Cisco Network Diagram Generator",
+    "content": "",
+    "tags": [
+      "cisco",
+      "networking",
+      "drawio"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "agent-md-refactor",
+    "content": "",
+    "tags": [
+      "agent instructions",
+      "markdown",
+      "refactoring"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "app-store-changelog",
+    "content": "",
+    "tags": [
+      "app store",
+      "release notes",
+      "changelog"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-danger-x-to-markdown",
+    "content": "",
+    "tags": [
+      "X",
+      "Twitter",
+      "Markdown"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-url-to-markdown",
+    "content": "",
+    "tags": [
+      "markdown",
+      "web scraping",
+      "Chrome CDP"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "context7",
+    "content": "",
+    "tags": [
+      "documentation",
+      "api-reference",
+      "libraries"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "crafting-effective-readmes",
+    "content": "",
+    "tags": [
+      "documentation",
+      "readme",
+      "technical writing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "doc-coauthoring",
+    "content": "",
+    "tags": [
+      "documentation",
+      "writing",
+      "workflow"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "docs-workflow",
+    "content": "",
+    "tags": [
+      "documentation",
+      "workflow",
+      "project setup"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "document-writer",
+    "content": "",
+    "tags": [
+      "documentation",
+      "writing",
+      "nuxt"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "draw-io",
+    "content": "",
+    "tags": [
+      "draw.io",
+      "diagrams",
+      "XML editing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "employment-contract-templates",
+    "content": "",
+    "tags": [
+      "employment law",
+      "HR",
+      "legal documents"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "frontend-to-backend-requirements",
+    "content": "",
+    "tags": [
+      "api requirements",
+      "frontend development",
+      "backend development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "marp-slide",
+    "content": "",
+    "tags": [
+      "Marp",
+      "presentations",
+      "slides"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "mermaid-diagrams",
+    "content": "",
+    "tags": [
+      "Mermaid",
+      "diagrams",
+      "UML"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "obsidian-markdown",
+    "content": "",
+    "tags": [
+      "obsidian",
+      "markdown",
+      "knowledge base"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "openapi-spec-generation",
+    "content": "",
+    "tags": [
+      "openapi",
+      "api spec",
+      "api documentation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-openapi-documentation",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "OpenAPI",
+      "Swagger UI"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "typescript-docs",
+    "content": "",
+    "tags": [
+      "TypeScript",
+      "Documentation",
+      "TypeDoc"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "web-to-markdown",
+    "content": "",
+    "tags": [
+      "markdown",
+      "web content",
+      "web scraping"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "writing-clearly-and-concisely",
+    "content": "",
+    "tags": [
+      "technical writing",
+      "documentation",
+      "clear communication"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "writing-skills",
+    "content": "",
+    "tags": [
+      "AI skill authoring",
+      "Test-Driven Development",
+      "TDD"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "DeepWiki-rs (Litho)",
+    "content": "",
+    "tags": [
+      "documentation",
+      "rust",
+      "c4-model"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Metabase Documentation Writer",
+    "content": "",
+    "tags": [
+      "metabase",
+      "documentation",
+      "markdown"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Mermaid Expert",
+    "content": "",
+    "tags": [
+      "documentation",
+      "visualization",
+      "mermaid"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Rust Documentation Standards",
+    "content": "",
+    "tags": [
+      "rust",
+      "rustdoc",
+      "documentation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "docx",
+    "content": "",
+    "tags": [
+      "docx",
+      "word",
+      "document management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "office",
+    "content": "",
+    "tags": [
+      "docx",
+      "xlsx",
+      "pdf"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "pptx",
+    "content": "",
+    "tags": [
+      "pptx",
+      "powerpoint",
+      "presentations"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Resume Builder",
+    "content": "",
+    "tags": [
+      "resume",
+      "json",
+      "career"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "PDF Processing",
+    "content": "",
+    "tags": [
+      "pdf",
+      "python",
+      "ocr"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Market Research Reports",
+    "content": "",
+    "tags": [
+      "latex",
+      "consulting",
+      "market-analysis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Word Document Management Skill",
+    "content": "",
+    "tags": [
+      "docx",
+      "automation",
+      "node"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Analyzing Financial Statements",
+    "content": "",
+    "tags": [
+      "finance",
+      "analysis",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Financial Document Parser",
+    "content": "",
+    "tags": [
+      "finance",
+      "automation",
+      "data-extraction"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Prevent Waterfall Chains in API Routes",
+    "content": "",
+    "tags": [
+      "api-routes",
+      "server-actions",
+      "waterfalls"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Defer Await Until Needed",
+    "content": "",
+    "tags": [
+      "async",
+      "await",
+      "conditional"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Dependency-Based Parallelization",
+    "content": "",
+    "tags": [
+      "async",
+      "parallelization",
+      "dependencies"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Promise.all() for Independent Operations",
+    "content": "",
+    "tags": [
+      "async",
+      "parallelization",
+      "promises"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Strategic Suspense Boundaries",
+    "content": "",
+    "tags": [
+      "async",
+      "suspense",
+      "streaming"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "building-native-ui",
+    "content": "",
+    "tags": [
+      "Expo",
+      "React Native",
+      "UI/UX Design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "expo-api-routes",
+    "content": "",
+    "tags": [
+      "Expo",
+      "API Routes",
+      "Expo Router"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "expo-deployment",
+    "content": "",
+    "tags": [
+      "Expo",
+      "EAS CLI",
+      "mobile deployment"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "expo-dev-client",
+    "content": "",
+    "tags": [
+      "Expo",
+      "Dev Client",
+      "EAS Build"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "expo-tailwind-setup",
+    "content": "",
+    "tags": [
+      "Expo",
+      "Tailwind CSS v4",
+      "React Native"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "native-data-fetching",
+    "content": "",
+    "tags": [
+      "API",
+      "Networking",
+      "Data Fetching"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-native-expo",
+    "content": "",
+    "tags": [
+      "react native",
+      "expo",
+      "mobile development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "upgrading-expo",
+    "content": "",
+    "tags": [
+      "Expo",
+      "SDK upgrade",
+      "React Native"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "use-dom",
+    "content": "",
+    "tags": [
+      "Expo",
+      "React Native",
+      "Webview"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "commit-work",
+    "content": "",
+    "tags": [
+      "git",
+      "version control",
+      "commits"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "git-advanced-workflows",
+    "content": "",
+    "tags": [
+      "git",
+      "version control",
+      "rebase"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "here-be-git",
+    "content": "",
+    "tags": [
+      "git",
+      "version control",
+      "project setup"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "open-source-contributions",
+    "content": "",
+    "tags": [
+      "open-source",
+      "pull-request",
+      "contributions"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "using-git-worktrees",
+    "content": "",
+    "tags": [
+      "git",
+      "worktrees",
+      "workflow"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Resolve Conflicts",
+    "content": "",
+    "tags": [
+      "git",
+      "workflow",
+      "collaboration"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Batch DOM CSS Changes",
+    "content": "",
+    "tags": [
+      "javascript",
+      "dom",
+      "css"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Cache Repeated Function Calls",
+    "content": "",
+    "tags": [
+      "javascript",
+      "cache",
+      "memoization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Cache Property Access in Loops",
+    "content": "",
+    "tags": [
+      "javascript",
+      "loops",
+      "optimization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Cache Storage API Calls",
+    "content": "",
+    "tags": [
+      "javascript",
+      "localStorage",
+      "storage"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Combine Multiple Array Iterations",
+    "content": "",
+    "tags": [
+      "javascript",
+      "arrays",
+      "loops"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Early Return from Functions",
+    "content": "",
+    "tags": [
+      "javascript",
+      "functions",
+      "optimization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Hoist RegExp Creation",
+    "content": "",
+    "tags": [
+      "javascript",
+      "regexp",
+      "optimization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Build Index Maps for Repeated Lookups",
+    "content": "",
+    "tags": [
+      "javascript",
+      "map",
+      "indexing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Early Length Check for Array Comparisons",
+    "content": "",
+    "tags": [
+      "javascript",
+      "arrays",
+      "performance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use Loop for Min/Max Instead of Sort",
+    "content": "",
+    "tags": [
+      "javascript",
+      "arrays",
+      "performance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use Set/Map for O(1) Lookups",
+    "content": "",
+    "tags": [
+      "javascript",
+      "set",
+      "map"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use toSorted() Instead of sort() for Immutability",
+    "content": "",
+    "tags": [
+      "javascript",
+      "arrays",
+      "immutability"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ab-test-setup",
+    "content": "",
+    "tags": [
+      "A/B testing",
+      "experimentation",
+      "split testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "analytics-tracking",
+    "content": "",
+    "tags": [
+      "google analytics",
+      "ga4",
+      "event tracking"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-post-to-wechat",
+    "content": "",
+    "tags": [
+      "WeChat",
+      "social media automation",
+      "content publishing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-post-to-x",
+    "content": "",
+    "tags": [
+      "twitter",
+      "x",
+      "social media"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-slide-deck",
+    "content": "",
+    "tags": [
+      "slide deck",
+      "presentation",
+      "generator"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-xhs-images",
+    "content": "",
+    "tags": [
+      "xiaohongshu",
+      "infographics",
+      "content creation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "competitive-landscape",
+    "content": "",
+    "tags": [
+      "competitive analysis",
+      "market strategy",
+      "business intelligence"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "competitor-alternatives",
+    "content": "",
+    "tags": [
+      "SEO",
+      "marketing",
+      "competitor analysis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "copy-editing",
+    "content": "",
+    "tags": [
+      "copywriting",
+      "editing",
+      "marketing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "copywriting",
+    "content": "",
+    "tags": [
+      "copywriting",
+      "marketing",
+      "content creation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "domain-name-brainstormer",
+    "content": "",
+    "tags": [
+      "domain names",
+      "branding",
+      "naming"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "email-sequence",
+    "content": "",
+    "tags": [
+      "email marketing",
+      "email automation",
+      "drip campaigns"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "form-cro",
+    "content": "",
+    "tags": [
+      "form optimization",
+      "conversion rate optimization",
+      "lead generation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "free-tool-strategy",
+    "content": "",
+    "tags": [
+      "marketing",
+      "engineering as marketing",
+      "lead generation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "game-changing-features",
+    "content": "",
+    "tags": [
+      "product strategy",
+      "10x thinking",
+      "feature discovery"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "launch-strategy",
+    "content": "",
+    "tags": [
+      "product launch",
+      "go-to-market",
+      "feature release"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "market-sizing-analysis",
+    "content": "",
+    "tags": [
+      "market sizing",
+      "TAM",
+      "SAM"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "marketing-ideas",
+    "content": "",
+    "tags": [
+      "SaaS marketing",
+      "software marketing",
+      "growth hacking"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "marketing-psychology",
+    "content": "",
+    "tags": [
+      "marketing",
+      "psychology",
+      "mental models"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "onboarding-cro",
+    "content": "",
+    "tags": [
+      "onboarding",
+      "user activation",
+      "cro"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "page-cro",
+    "content": "",
+    "tags": [
+      "CRO",
+      "conversion rate optimization",
+      "marketing pages"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "paid-ads",
+    "content": "",
+    "tags": [
+      "PPC",
+      "Google Ads",
+      "Meta Ads"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "paywall-upgrade-cro",
+    "content": "",
+    "tags": [
+      "paywall",
+      "upgrade screen",
+      "CRO"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "popup-cro",
+    "content": "",
+    "tags": [
+      "popup",
+      "modal",
+      "CRO"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "pricing-strategy",
+    "content": "",
+    "tags": [
+      "SaaS",
+      "pricing",
+      "monetization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "referral-program",
+    "content": "",
+    "tags": [
+      "referral marketing",
+      "affiliate marketing",
+      "word of mouth"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "signup-flow-cro",
+    "content": "",
+    "tags": [
+      "signup",
+      "registration",
+      "CRO"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "social-content",
+    "content": "",
+    "tags": [
+      "social media",
+      "content marketing",
+      "linkedin"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "startup-metrics-framework",
+    "content": "",
+    "tags": [
+      "startup",
+      "metrics",
+      "saas"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "LinkedIn Sales Navigator Alternative",
+    "content": "",
+    "tags": [
+      "sales",
+      "prospecting",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Content Trend Researcher",
+    "content": "",
+    "tags": [
+      "seo",
+      "content-strategy",
+      "market-research"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "macos-spm-app-packaging",
+    "content": "",
+    "tags": [
+      "macOS",
+      "SwiftPM",
+      "app packaging"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "mobile-android-design",
+    "content": "",
+    "tags": [
+      "Android",
+      "Jetpack Compose",
+      "Material Design 3"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "mobile-ios-design",
+    "content": "",
+    "tags": [
+      "iOS",
+      "SwiftUI",
+      "HIG"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-native-best-practices",
+    "content": "",
+    "tags": [
+      "react-native",
+      "performance",
+      "optimization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-native-design",
+    "content": "",
+    "tags": [
+      "react native",
+      "mobile development",
+      "ui/ux"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "swift-concurrency-expert",
+    "content": "",
+    "tags": [
+      "Swift",
+      "Concurrency",
+      "Actors"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "swiftui-liquid-glass",
+    "content": "",
+    "tags": [
+      "swiftui",
+      "ios",
+      "liquid glass"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "swiftui-view-refactor",
+    "content": "",
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "refactoring"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Flutter Development",
+    "content": "",
+    "tags": [
+      "flutter",
+      "dart",
+      "mobile-dev"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Android Kotlin Development",
+    "content": "",
+    "tags": [
+      "android",
+      "kotlin",
+      "jetpack-compose"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Mobile Design System",
+    "content": "",
+    "tags": [
+      "mobile",
+      "ux-design",
+      "performance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Build macOS Apps",
+    "content": "",
+    "tags": [
+      "swift",
+      "macos",
+      "swiftui"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Telegram Mini App Architect",
+    "content": "",
+    "tags": [
+      "telegram",
+      "mini-app",
+      "ton"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Flutter Expert",
+    "content": "",
+    "tags": [
+      "flutter",
+      "dart",
+      "mobile-development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "clerk-auth",
+    "content": "",
+    "tags": [
+      "clerk",
+      "authentication",
+      "nextjs"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nextjs",
+    "content": "",
+    "tags": [
+      "Next.js",
+      "App Router",
+      "React 19"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nextjs-app-router-patterns",
+    "content": "",
+    "tags": [
+      "Next.js",
+      "App Router",
+      "Server Components"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "tinacms",
+    "content": "",
+    "tags": [
+      "TinaCMS",
+      "Headless CMS",
+      "Git-backed CMS"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nuxt",
+    "content": "",
+    "tags": [
+      "Nuxt.js",
+      "Vue.js",
+      "Frontend Development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nuxt-better-auth",
+    "content": "",
+    "tags": [
+      "Nuxt.js",
+      "Authentication",
+      "Security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nuxt-content",
+    "content": "",
+    "tags": [
+      "Nuxt.js",
+      "Content Management",
+      "CMS"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nuxt-modules",
+    "content": "",
+    "tags": [
+      "Nuxt.js",
+      "Module development",
+      "Vue.js"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nuxt-ui",
+    "content": "",
+    "tags": [
+      "Nuxt.js",
+      "Nuxt UI",
+      "Vue.js"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "nuxthub",
+    "content": "",
+    "tags": [
+      "Nuxt",
+      "NuxtHub",
+      "Full-stack"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "modern-javascript-patterns",
+    "content": "",
+    "tags": [
+      "javascript",
+      "es6",
+      "async/await"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-lighting",
+    "content": "",
+    "tags": [
+      "three.js",
+      "3D graphics",
+      "lighting"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "billing-automation",
+    "content": "",
+    "tags": [
+      "billing",
+      "subscriptions",
+      "payments"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "paypal-integration",
+    "content": "",
+    "tags": [
+      "paypal",
+      "payment gateway",
+      "e-commerce"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "pci-compliance",
+    "content": "",
+    "tags": [
+      "PCI DSS",
+      "payment processing",
+      "cardholder data"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "stripe-best-practices",
+    "content": "",
+    "tags": [
+      "Stripe",
+      "payments",
+      "e-commerce"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "stripe-best-practices",
+    "content": "",
+    "tags": [
+      "Stripe",
+      "payments",
+      "e-commerce"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "stripe-integration",
+    "content": "",
+    "tags": [
+      "Stripe",
+      "payments",
+      "e-commerce"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "upgrade-stripe",
+    "content": "",
+    "tags": [
+      "Stripe",
+      "API upgrade",
+      "SDK"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "async-python-patterns",
+    "content": "",
+    "tags": [
+      "python",
+      "asyncio",
+      "async/await"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-python-workers",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "Python",
+      "Serverless"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "flask",
+    "content": "",
+    "tags": [
+      "Flask",
+      "Python",
+      "Web Development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "pdf",
+    "content": "",
+    "tags": [
+      "PDF",
+      "document processing",
+      "Python"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "python-packaging",
+    "content": "",
+    "tags": [
+      "python",
+      "packaging",
+      "pypi"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "python-performance-optimization",
+    "content": "",
+    "tags": [
+      "python",
+      "performance",
+      "optimization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "risk-metrics-calculation",
+    "content": "",
+    "tags": [
+      "financial analysis",
+      "risk management",
+      "portfolio management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "uv-package-manager",
+    "content": "",
+    "tags": [
+      "Python",
+      "Package Manager",
+      "Dependency Management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Data Analyst Agent",
+    "content": "",
+    "tags": [
+      "data-analysis",
+      "sql",
+      "pandas"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Creating Financial Models",
+    "content": "",
+    "tags": [
+      "finance",
+      "valuation",
+      "python"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Streamlit App Development",
+    "content": "",
+    "tags": [
+      "python",
+      "data-science",
+      "dashboarding"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Python Expert",
+    "content": "",
+    "tags": [
+      "python",
+      "refactoring",
+      "linting"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Math Tools",
+    "content": "",
+    "tags": [
+      "mathematics",
+      "symbolic-computation",
+      "sympy"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Data Cleaning Pipeline",
+    "content": "",
+    "tags": [
+      "data-science",
+      "python",
+      "pandas"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Defer State Reads to Usage Point",
+    "content": "",
+    "tags": [
+      "rerender",
+      "searchParams",
+      "localStorage"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Narrow Effect Dependencies",
+    "content": "",
+    "tags": [
+      "rerender",
+      "useEffect",
+      "dependencies"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Subscribe to Derived State",
+    "content": "",
+    "tags": [
+      "rerender",
+      "derived-state",
+      "media-query"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use Functional setState Updates",
+    "content": "",
+    "tags": [
+      "react",
+      "hooks",
+      "useState"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use Lazy State Initialization",
+    "content": "",
+    "tags": [
+      "react",
+      "hooks",
+      "useState"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Extract to Memoized Components",
+    "content": "",
+    "tags": [
+      "rerender",
+      "memo",
+      "useMemo"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use Transitions for Non-Urgent Updates",
+    "content": "",
+    "tags": [
+      "rerender",
+      "transitions",
+      "startTransition"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "auto-animate",
+    "content": "",
+    "tags": [
+      "auto-animate",
+      "animation",
+      "react"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "motion",
+    "content": "",
+    "tags": [
+      "animation",
+      "react",
+      "frontend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "mui",
+    "content": "",
+    "tags": [
+      "MUI",
+      "Material-UI",
+      "React"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-patterns",
+    "content": "",
+    "tags": [
+      "React",
+      "React 19",
+      "Server Components"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-dev",
+    "content": "",
+    "tags": [
+      "React",
+      "TypeScript",
+      "Frontend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-hook-form-zod",
+    "content": "",
+    "tags": [
+      "react",
+      "forms",
+      "validation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-modernization",
+    "content": "",
+    "tags": [
+      "React",
+      "Hooks",
+      "Modernization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-state-management",
+    "content": "",
+    "tags": [
+      "react",
+      "state management",
+      "redux"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "react-useeffect",
+    "content": "",
+    "tags": [
+      "react",
+      "useEffect",
+      "react hooks"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "remotion-best-practices",
+    "content": "",
+    "tags": [
+      "remotion",
+      "react",
+      "video generation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "shadcn-ui",
+    "content": "",
+    "tags": [
+      "shadcn-ui",
+      "React",
+      "UI components"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "tanstack-query",
+    "content": "",
+    "tags": [
+      "tanstack query",
+      "react query",
+      "react"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "TanStack Router",
+    "content": "",
+    "tags": [
+      "react",
+      "routing",
+      "tanstack"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "TanStack Start",
+    "content": "",
+    "tags": [
+      "TanStack Start",
+      "React",
+      "Full-Stack"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "TanStack Table",
+    "content": "",
+    "tags": [
+      "tanstack",
+      "react",
+      "table"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "tiptap",
+    "content": "",
+    "tags": [
+      "tiptap",
+      "rich text editor",
+      "react"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "web-artifacts-builder",
+    "content": "",
+    "tags": [
+      "React",
+      "Tailwind CSS",
+      "shadcn/ui"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "zustand-state-management",
+    "content": "",
+    "tags": [
+      "zustand",
+      "react",
+      "state management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use Activity Component for Show/Hide",
+    "content": "",
+    "tags": [
+      "rendering",
+      "activity",
+      "visibility"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Animate SVG Wrapper Instead of SVG Element",
+    "content": "",
+    "tags": [
+      "rendering",
+      "svg",
+      "css"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use Explicit Conditional Rendering",
+    "content": "",
+    "tags": [
+      "rendering",
+      "conditional",
+      "jsx"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "CSS content-visibility for Long Lists",
+    "content": "",
+    "tags": [
+      "rendering",
+      "css",
+      "content-visibility"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Hoist Static JSX Elements",
+    "content": "",
+    "tags": [
+      "rendering",
+      "jsx",
+      "static"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Prevent Hydration Mismatch Without Flickering",
+    "content": "",
+    "tags": [
+      "rendering",
+      "ssr",
+      "hydration"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Optimize SVG Precision",
+    "content": "",
+    "tags": [
+      "rendering",
+      "svg",
+      "optimization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "address-sanitizer",
+    "content": "",
+    "tags": [
+      "memory safety",
+      "C++",
+      "Rust"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aflpp",
+    "content": "",
+    "tags": [
+      "AFL++",
+      "fuzzing",
+      "security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "algorand-vulnerability-scanner",
+    "content": "",
+    "tags": [
+      "Algorand",
+      "smart contract",
+      "vulnerability scanner"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "anti-reversing-techniques",
+    "content": "",
+    "tags": [
+      "software security",
+      "reverse engineering",
+      "malware analysis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "atheris",
+    "content": "",
+    "tags": [
+      "python",
+      "fuzzing",
+      "security testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "attack-tree-construction",
+    "content": "",
+    "tags": [
+      "threat modeling",
+      "cybersecurity",
+      "risk analysis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "audit-context-building",
+    "content": "",
+    "tags": [
+      "code analysis",
+      "security audit",
+      "context building"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "audit-prep-assistant",
+    "content": "",
+    "tags": [
+      "security",
+      "audit",
+      "code review"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "auth-implementation-patterns",
+    "content": "",
+    "tags": [
+      "authentication",
+      "authorization",
+      "JWT"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-sdk-java-v2-kms",
+    "content": "",
+    "tags": [
+      "AWS KMS",
+      "Java",
+      "Encryption"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aws-sdk-java-v2-secrets-manager",
+    "content": "",
+    "tags": [
+      "AWS",
+      "Java",
+      "Secrets Manager"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "azure-auth",
+    "content": "",
+    "tags": [
+      "azure ad",
+      "microsoft entra id",
+      "react"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "better-auth-best-practices",
+    "content": "",
+    "tags": [
+      "authentication",
+      "security",
+      "typescript"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "better-auth",
+    "content": "",
+    "tags": [
+      "authentication",
+      "OAuth",
+      "D1 database"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "binary-analysis-patterns",
+    "content": "",
+    "tags": [
+      "binary analysis",
+      "assembly",
+      "disassembly"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cairo-vulnerability-scanner",
+    "content": "",
+    "tags": [
+      "cairo",
+      "starknet",
+      "smart contract"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cargo-fuzz",
+    "content": "",
+    "tags": [
+      "Rust",
+      "Fuzzing",
+      "Security Testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-turnstile",
+    "content": "",
+    "tags": [
+      "cloudflare",
+      "turnstile",
+      "security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "code-maturity-assessor",
+    "content": "",
+    "tags": [
+      "code quality",
+      "security audit",
+      "code review"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "codeql",
+    "content": "",
+    "tags": [
+      "CodeQL",
+      "static analysis",
+      "security audit"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "codeql",
+    "content": "",
+    "tags": [
+      "CodeQL",
+      "static analysis",
+      "security audit"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "constant-time-analysis",
+    "content": "",
+    "tags": [
+      "cryptography",
+      "timing attacks",
+      "side-channel"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "constant-time-testing",
+    "content": "",
+    "tags": [
+      "security",
+      "cryptography",
+      "timing attacks"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cosmos-vulnerability-scanner",
+    "content": "",
+    "tags": [
+      "Cosmos SDK",
+      "CosmWasm",
+      "blockchain security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "coverage-analysis",
+    "content": "",
+    "tags": [
+      "fuzzing",
+      "code coverage",
+      "security testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "create-auth-skill",
+    "content": "",
+    "tags": [
+      "authentication",
+      "security",
+      "typescript"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "differential-review",
+    "content": "",
+    "tags": [
+      "security",
+      "code review",
+      "vulnerability scan"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "entry-point-analyzer",
+    "content": "",
+    "tags": [
+      "smart contracts",
+      "blockchain",
+      "security audit"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "firebase-apk-scanner",
+    "content": "",
+    "tags": [
+      "Firebase",
+      "Android",
+      "APK"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "fix-review",
+    "content": "",
+    "tags": [
+      "security review",
+      "vulnerability fix",
+      "code remediation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "fuzzing-dictionary",
+    "content": "",
+    "tags": [
+      "fuzzing",
+      "security testing",
+      "vulnerability"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "fuzzing-obstacles",
+    "content": "",
+    "tags": [
+      "fuzzing",
+      "security testing",
+      "code coverage"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "gdpr-data-handling",
+    "content": "",
+    "tags": [
+      "GDPR",
+      "data privacy",
+      "compliance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "guidelines-advisor",
+    "content": "",
+    "tags": [
+      "smart contract",
+      "blockchain",
+      "security audit"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "harness-writing",
+    "content": "",
+    "tags": [
+      "fuzzing",
+      "security testing",
+      "vulnerability discovery"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "k8s-security-policies",
+    "content": "",
+    "tags": [
+      "Kubernetes",
+      "k8s",
+      "security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "libafl",
+    "content": "",
+    "tags": [
+      "fuzzing",
+      "security testing",
+      "vulnerability research"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "libfuzzer",
+    "content": "",
+    "tags": [
+      "fuzzing",
+      "C++",
+      "C"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "MCP OAuth Cloudflare",
+    "content": "",
+    "tags": [
+      "OAuth",
+      "Cloudflare Workers",
+      "MCP server"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "memory-forensics",
+    "content": "",
+    "tags": [
+      "memory forensics",
+      "digital forensics",
+      "incident response"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "memory-safety-patterns",
+    "content": "",
+    "tags": [
+      "memory safety",
+      "rust",
+      "c++"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "mtls-configuration",
+    "content": "",
+    "tags": [
+      "mTLS",
+      "TLS",
+      "zero-trust"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "oauth-integrations",
+    "content": "",
+    "tags": [
+      "OAuth",
+      "GitHub",
+      "Microsoft"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ossfuzz",
+    "content": "",
+    "tags": [
+      "oss-fuzz",
+      "fuzzing",
+      "security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "protocol-reverse-engineering",
+    "content": "",
+    "tags": [
+      "network",
+      "protocols",
+      "reverse engineering"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ruzzy",
+    "content": "",
+    "tags": [
+      "Ruby",
+      "fuzzing",
+      "security testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "sarif-parsing",
+    "content": "",
+    "tags": [
+      "SARIF",
+      "security",
+      "static analysis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "sast-configuration",
+    "content": "",
+    "tags": [
+      "SAST",
+      "DevSecOps",
+      "security scanning"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "secrets-management",
+    "content": "",
+    "tags": [
+      "secrets management",
+      "security",
+      "devops"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "secure-workflow-guide",
+    "content": "",
+    "tags": [
+      "security",
+      "smart contracts",
+      "blockchain"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "security-requirement-extraction",
+    "content": "",
+    "tags": [
+      "security",
+      "threat modeling",
+      "requirements"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "semgrep",
+    "content": "",
+    "tags": [
+      "semgrep",
+      "static analysis",
+      "code security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "semgrep",
+    "content": "",
+    "tags": [
+      "semgrep",
+      "static analysis",
+      "code security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "semgrep-rule-creator",
+    "content": "",
+    "tags": [
+      "Semgrep",
+      "static analysis",
+      "code security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "semgrep-rule-variant-creator",
+    "content": "",
+    "tags": [
+      "Semgrep",
+      "static analysis",
+      "code security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "sharp-edges",
+    "content": "",
+    "tags": [
+      "security",
+      "API design",
+      "configuration"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "burpsuite-project-parser",
+    "content": "",
+    "tags": [
+      "Burp Suite",
+      "web security",
+      "penetration testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "solana-vulnerability-scanner",
+    "content": "",
+    "tags": [
+      "Solana",
+      "security",
+      "audit"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "solidity-security",
+    "content": "",
+    "tags": [
+      "solidity",
+      "smart contracts",
+      "blockchain"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spec-to-code-compliance",
+    "content": "",
+    "tags": [
+      "blockchain",
+      "audit",
+      "compliance"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-security-jwt",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "JWT",
+      "Spring Security"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "stride-analysis-patterns",
+    "content": "",
+    "tags": [
+      "security",
+      "threat modeling",
+      "stride"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "substrate-vulnerability-scanner",
+    "content": "",
+    "tags": [
+      "Substrate",
+      "Polkadot",
+      "blockchain"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "testing-handbook-generator",
+    "content": "",
+    "tags": [
+      "skill generation",
+      "security testing",
+      "appsec"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threat-mitigation-mapping",
+    "content": "",
+    "tags": [
+      "cybersecurity",
+      "threat modeling",
+      "risk management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "token-integration-analyzer",
+    "content": "",
+    "tags": [
+      "web3",
+      "blockchain",
+      "smart contracts"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ton-vulnerability-scanner",
+    "content": "",
+    "tags": [
+      "TON",
+      "FunC",
+      "smart contracts"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "variant-analysis",
+    "content": "",
+    "tags": [
+      "security audit",
+      "vulnerability analysis",
+      "bug hunting"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "wycheproof",
+    "content": "",
+    "tags": [
+      "wycheproof",
+      "cryptography",
+      "security testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Reverse Engineering Game Security Tools",
+    "content": "",
+    "tags": [
+      "reverse-engineering",
+      "security",
+      "kernel"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Game Hacking Techniques",
+    "content": "",
+    "tags": [
+      "security",
+      "reverse-engineering",
+      "anti-cheat"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "audit-website",
+    "content": "",
+    "tags": [
+      "SEO",
+      "website analysis",
+      "site audit"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "programmatic-seo",
+    "content": "",
+    "tags": [
+      "SEO",
+      "programmatic SEO",
+      "content automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "responsive-images",
+    "content": "",
+    "tags": [
+      "responsive images",
+      "web performance",
+      "frontend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "schema-markup",
+    "content": "",
+    "tags": [
+      "schema",
+      "structured data",
+      "JSON-LD"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "seo-audit",
+    "content": "",
+    "tags": [
+      "SEO",
+      "audit",
+      "technical SEO"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "seo-meta",
+    "content": "",
+    "tags": [
+      "SEO",
+      "meta tags",
+      "Open Graph"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Google Official SEO Guide",
+    "content": "",
+    "tags": [
+      "seo",
+      "google-search",
+      "schema"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Core Web Vitals Optimization",
+    "content": "",
+    "tags": [
+      "performance",
+      "seo",
+      "web-vitals"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Use after() for Non-Blocking Operations",
+    "content": "",
+    "tags": [
+      "server",
+      "async",
+      "logging"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Cross-Request LRU Caching",
+    "content": "",
+    "tags": [
+      "server",
+      "cache",
+      "lru"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Per-Request Deduplication with React.cache()",
+    "content": "",
+    "tags": [
+      "server",
+      "cache",
+      "react-cache"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Parallel Data Fetching with Component Composition",
+    "content": "",
+    "tags": [
+      "server",
+      "rsc",
+      "parallel-fetching"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Minimize Serialization at RSC Boundaries",
+    "content": "",
+    "tags": [
+      "server",
+      "rsc",
+      "serialization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "bats-testing-patterns",
+    "content": "",
+    "tags": [
+      "bats",
+      "shell scripting",
+      "bash"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "e2e-testing-patterns",
+    "content": "",
+    "tags": [
+      "e2e testing",
+      "playwright",
+      "cypress"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "javascript-testing-patterns",
+    "content": "",
+    "tags": [
+      "javascript",
+      "typescript",
+      "jest"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "langchain4j-testing-strategies",
+    "content": "",
+    "tags": [
+      "LangChain4J",
+      "AI testing",
+      "LLM testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "playwright-local",
+    "content": "",
+    "tags": [
+      "playwright",
+      "browser automation",
+      "web testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "property-based-testing",
+    "content": "",
+    "tags": [
+      "testing",
+      "property-based testing",
+      "PBT"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "python-testing-patterns",
+    "content": "",
+    "tags": [
+      "python",
+      "testing",
+      "pytest"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "qa-test-planner",
+    "content": "",
+    "tags": [
+      "QA",
+      "testing",
+      "test plan"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "screen-reader-testing",
+    "content": "",
+    "tags": [
+      "accessibility",
+      "a11y",
+      "screen readers"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "spring-boot-test-patterns",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "testing",
+      "JUnit 5"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "temporal-python-testing",
+    "content": "",
+    "tags": [
+      "Temporal",
+      "Python",
+      "Testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "test-driven-development",
+    "content": "",
+    "tags": [
+      "TDD",
+      "testing",
+      "software development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-application-events",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "JUnit 5",
+      "ApplicationEvent"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-bean-validation",
+    "content": "",
+    "tags": [
+      "Jakarta Bean Validation",
+      "Unit Testing",
+      "Java"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-boundary-conditions",
+    "content": "",
+    "tags": [
+      "unit testing",
+      "boundary testing",
+      "edge cases"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-caching",
+    "content": "",
+    "tags": [
+      "Spring",
+      "Cache",
+      "Unit Test"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-config-properties",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "@ConfigurationProperties",
+      "Unit Testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-controller-layer",
+    "content": "",
+    "tags": [
+      "unit testing",
+      "Spring Boot",
+      "MockMvc"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-exception-handler",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "Unit Testing",
+      "Exception Handling"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-json-serialization",
+    "content": "",
+    "tags": [
+      "Java",
+      "Kotlin",
+      "Spring Boot"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-mapper-converter",
+    "content": "",
+    "tags": [
+      "unit testing",
+      "mappers",
+      "converters"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-parameterized",
+    "content": "",
+    "tags": [
+      "JUnit 5",
+      "unit testing",
+      "parameterized tests"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-scheduled-async",
+    "content": "",
+    "tags": [
+      "Spring Boot",
+      "JUnit",
+      "Unit Testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-security-authorization",
+    "content": "",
+    "tags": [
+      "Spring Security",
+      "unit testing",
+      "authorization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-service-layer",
+    "content": "",
+    "tags": [
+      "java",
+      "spring boot",
+      "mockito"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-utility-methods",
+    "content": "",
+    "tags": [
+      "java",
+      "junit5",
+      "unit testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "unit-test-wiremock-rest-api",
+    "content": "",
+    "tags": [
+      "WireMock",
+      "REST API",
+      "Unit Testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "wcag-audit-patterns",
+    "content": "",
+    "tags": [
+      "WCAG 2.2",
+      "Accessibility",
+      "Audit"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "web3-testing",
+    "content": "",
+    "tags": [
+      "web3",
+      "smart contracts",
+      "solidity"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "webapp-testing",
+    "content": "",
+    "tags": [
+      "Playwright",
+      "UI Testing",
+      "Frontend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Playwright MCP Testing",
+    "content": "",
+    "tags": [
+      "testing",
+      "browser-automation",
+      "playwright"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Dev Browser",
+    "content": "",
+    "tags": [
+      "automation",
+      "playwright",
+      "web-scraping"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Vitest Testing Framework",
+    "content": "",
+    "tags": [
+      "testing",
+      "vitest",
+      "vite"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Chrome DevTools Agent Skill",
+    "content": "",
+    "tags": [
+      "puppeteer",
+      "automation",
+      "testing"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Playwright Browser Automation",
+    "content": "",
+    "tags": [
+      "playwright",
+      "testing",
+      "browser-automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Test Cases Generator",
+    "content": "",
+    "tags": [
+      "qa",
+      "testing",
+      "documentation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "angular-migration",
+    "content": "",
+    "tags": [
+      "Angular",
+      "AngularJS",
+      "Migration"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "openapi-to-typescript",
+    "content": "",
+    "tags": [
+      "OpenAPI",
+      "TypeScript",
+      "API"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ts-library",
+    "content": "",
+    "tags": [
+      "typescript",
+      "library",
+      "monorepo"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "typescript-advanced-types",
+    "content": "",
+    "tags": [
+      "typescript",
+      "generics",
+      "conditional types"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "typescript-mcp",
+    "content": "",
+    "tags": [
+      "TypeScript",
+      "Cloudflare Workers",
+      "MCP"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "LobeHub Zustand Store Patterns",
+    "content": "",
+    "tags": [
+      "zustand",
+      "typescript",
+      "state-management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "TypeScript Review for Metabase",
+    "content": "",
+    "tags": [
+      "typescript",
+      "metabase",
+      "frontend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "accessibility",
+    "content": "",
+    "tags": [
+      "accessibility",
+      "WCAG",
+      "inclusive design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "accessibility-compliance",
+    "content": "",
+    "tags": [
+      "WCAG",
+      "accessibility",
+      "ARIA"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "brand-guidelines",
+    "content": "",
+    "tags": [
+      "branding",
+      "corporate identity",
+      "design system"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "color-palette",
+    "content": "",
+    "tags": [
+      "color",
+      "palette",
+      "UI/UX"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "design-system-starter",
+    "content": "",
+    "tags": [
+      "design system",
+      "UI/UX",
+      "frontend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "favicon-gen",
+    "content": "",
+    "tags": [
+      "favicon",
+      "icon generator",
+      "web design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "frontend-design",
+    "content": "",
+    "tags": [
+      "frontend",
+      "UI/UX",
+      "web design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "icon-design",
+    "content": "",
+    "tags": [
+      "UI/UX",
+      "iconography",
+      "design system"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "interaction-design",
+    "content": "",
+    "tags": [
+      "UI/UX",
+      "microinteractions",
+      "motion design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "kpi-dashboard-design",
+    "content": "",
+    "tags": [
+      "KPIs",
+      "Dashboards",
+      "Data Visualization"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "responsive-design",
+    "content": "",
+    "tags": [
+      "responsive design",
+      "css grid",
+      "flexbox"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "swiftui-ui-patterns",
+    "content": "",
+    "tags": [
+      "SwiftUI",
+      "iOS",
+      "UI/UX"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "tailwind-css-patterns",
+    "content": "",
+    "tags": [
+      "Tailwind CSS",
+      "frontend",
+      "CSS"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "tailwind-design-system",
+    "content": "",
+    "tags": [
+      "Tailwind CSS",
+      "Design System",
+      "UI Kit"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "tailwind-patterns",
+    "content": "",
+    "tags": [
+      "Tailwind CSS",
+      "UI patterns",
+      "frontend"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "tailwind-v4-shadcn",
+    "content": "",
+    "tags": [
+      "tailwind css",
+      "shadcn ui",
+      "react"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "theme-factory",
+    "content": "",
+    "tags": [
+      "styling",
+      "themes",
+      "design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-fundamentals",
+    "content": "",
+    "tags": [
+      "Three.js",
+      "3D graphics",
+      "WebGL"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-interaction",
+    "content": "",
+    "tags": [
+      "Three.js",
+      "3D graphics",
+      "Web3D"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-loaders",
+    "content": "",
+    "tags": [
+      "threejs",
+      "3d graphics",
+      "asset loading"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-materials",
+    "content": "",
+    "tags": [
+      "three.js",
+      "materials",
+      "pbr"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "threejs-textures",
+    "content": "",
+    "tags": [
+      "Three.js",
+      "textures",
+      "3D graphics"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "visual-design-foundations",
+    "content": "",
+    "tags": [
+      "design system",
+      "UI/UX",
+      "front-end"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "web-component-design",
+    "content": "",
+    "tags": [
+      "web components",
+      "UI development",
+      "React"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Anthropic Brand Guidelines",
+    "content": "",
+    "tags": [
+      "branding",
+      "typography",
+      "design-automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "UI UX Pro Max",
+    "content": "",
+    "tags": [
+      "ui-design",
+      "ux-guidelines",
+      "accessibility"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "SVG Precision Skill",
+    "content": "",
+    "tags": [
+      "svg",
+      "graphics",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "UI/UX Expert Skill",
+    "content": "",
+    "tags": [
+      "react",
+      "tailwind",
+      "ui-design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Scroll Experience Architect",
+    "content": "",
+    "tags": [
+      "animation",
+      "parallax",
+      "ui-design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Shadcn UI and Aceternity UI Setup",
+    "content": "",
+    "tags": [
+      "nextjs",
+      "tailwindcss",
+      "radix-ui"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Three.js 3D Scene Management",
+    "content": "",
+    "tags": [
+      "threejs",
+      "webgl",
+      "graphics"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Dashboard Creator",
+    "content": "",
+    "tags": [
+      "visualization",
+      "reporting",
+      "html"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Penpot UI/UX Design Automation",
+    "content": "",
+    "tags": [
+      "ui",
+      "ux",
+      "design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Radix UI Design System Implementation",
+    "content": "",
+    "tags": [
+      "react",
+      "accessibility",
+      "design-system"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Svelte UI Design System",
+    "content": "",
+    "tags": [
+      "svelte",
+      "tailwind",
+      "ui-design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "motion",
+    "content": "",
+    "tags": [
+      "vue",
+      "nuxt",
+      "animation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "reka-ui",
+    "content": "",
+    "tags": [
+      "Vue 3",
+      "Reka UI",
+      "headless components"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "vue",
+    "content": "",
+    "tags": [
+      "Vue.js",
+      "Vue 3",
+      "Composition API"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "vue-best-practices",
+    "content": "",
+    "tags": [
+      "Vue.js",
+      "Vue 3",
+      "TypeScript"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "vueuse",
+    "content": "",
+    "tags": [
+      "Vue.js",
+      "Nuxt.js",
+      "composables"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "airflow-dag-patterns",
+    "content": "",
+    "tags": [
+      "Apache Airflow",
+      "DAG",
+      "data orchestration"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "aYOUR_API_KEY_HERE",
+    "content": "",
+    "tags": [
+      "clarification",
+      "requirements",
+      "ambiguity"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "baoyu-compress-image",
+    "content": "",
+    "tags": [
+      "image",
+      "compression",
+      "webp"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "brainstorming",
+    "content": "",
+    "tags": [
+      "design",
+      "planning",
+      "requirements"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "cloudflare-workflows",
+    "content": "",
+    "tags": [
+      "Cloudflare",
+      "Workflows",
+      "Serverless"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "code-review-excellence",
+    "content": "",
+    "tags": [
+      "code review",
+      "software quality",
+      "development workflow"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "command-creator",
+    "content": "",
+    "tags": [
+      "claude code",
+      "slash commands",
+      "ai automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "context-driven-development",
+    "content": "",
+    "tags": [
+      "ai development",
+      "project management",
+      "documentation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "daily-meeting-update",
+    "content": "",
+    "tags": [
+      "standup",
+      "scrum",
+      "daily meeting"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "developer-toolbox",
+    "content": "",
+    "tags": [
+      "workflow",
+      "coding",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "dispatching-parallel-agents",
+    "content": "",
+    "tags": [
+      "AI agent",
+      "parallel computing",
+      "task management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "executing-plans",
+    "content": "",
+    "tags": [
+      "workflow management",
+      "project execution",
+      "task management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "finishing-a-development-branch",
+    "content": "",
+    "tags": [
+      "git",
+      "merge",
+      "pull request"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "gepetto",
+    "content": "",
+    "tags": [
+      "implementation planning",
+      "feature development",
+      "software architecture"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "gh-issue-fix-flow",
+    "content": "",
+    "tags": [
+      "GitHub",
+      "gh CLI",
+      "issue management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "google-workspace",
+    "content": "",
+    "tags": [
+      "google workspace",
+      "gmail",
+      "calendar"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "jira",
+    "content": "",
+    "tags": [
+      "Jira",
+      "issue tracking",
+      "project management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "json-canvas",
+    "content": "",
+    "tags": [
+      "json canvas",
+      "obsidian",
+      "canvas"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "lorem-ipsum",
+    "content": "",
+    "tags": [
+      "lorem ipsum",
+      "placeholder text",
+      "dummy text"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ml-pipeline-workflow",
+    "content": "",
+    "tags": [
+      "MLOps",
+      "Machine Learning",
+      "Data Pipeline"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "naming-analyzer",
+    "content": "",
+    "tags": [
+      "code quality",
+      "naming conventions",
+      "refactoring"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "youtube-clipper",
+    "content": "",
+    "tags": [
+      "youtube",
+      "video",
+      "clipping"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "planning-with-files",
+    "content": "",
+    "tags": [
+      "AI workflow",
+      "task planning",
+      "code project management"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "project-planning",
+    "content": "",
+    "tags": [
+      "project management",
+      "planning",
+      "web development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "project-session-management",
+    "content": "",
+    "tags": [
+      "project management",
+      "session tracking",
+      "workflow automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "project-workflow",
+    "content": "",
+    "tags": [
+      "project management",
+      "automation",
+      "software development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ray-so-code-snippet",
+    "content": "",
+    "tags": [
+      "code snippet",
+      "ray.so",
+      "image generator"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "receiving-code-review",
+    "content": "",
+    "tags": [
+      "code review",
+      "feedback",
+      "software development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "requesting-code-review",
+    "content": "",
+    "tags": [
+      "code review",
+      "quality assurance",
+      "git workflow"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "requirements-clarity",
+    "content": "",
+    "tags": [
+      "requirements",
+      "project scope",
+      "clarification"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "session-handoff",
+    "content": "",
+    "tags": [
+      "AI agent",
+      "context management",
+      "session state"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "ship-learn-next",
+    "content": "",
+    "tags": [
+      "learning",
+      "productivity",
+      "workflow"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "skill-review",
+    "content": "",
+    "tags": [
+      "skill audit",
+      "AI agent quality",
+      "code review"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "startup-financial-modeling",
+    "content": "",
+    "tags": [
+      "financial modeling",
+      "startup finance",
+      "revenue forecasting"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "subagent-driven-development",
+    "content": "",
+    "tags": [
+      "AI agent",
+      "subagent",
+      "development workflow"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "sveltia-cms",
+    "content": "",
+    "tags": [
+      "Sveltia CMS",
+      "Headless CMS",
+      "Static Site"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "team-composition-analysis",
+    "content": "",
+    "tags": [
+      "startup",
+      "team planning",
+      "hiring"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "template-skill",
+    "content": "",
+    "tags": [
+      "skill creation",
+      "agent definition",
+      "ai workflow"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "track-management",
+    "content": "",
+    "tags": [
+      "workflow management",
+      "project management",
+      "feature development"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "verification-before-completion",
+    "content": "",
+    "tags": [
+      "verification",
+      "testing",
+      "code quality"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "workflow-orchestration-patterns",
+    "content": "",
+    "tags": [
+      "Temporal",
+      "distributed systems",
+      "microservices"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "workflow-patterns",
+    "content": "",
+    "tags": [
+      "TDD",
+      "workflow",
+      "git"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "writing-plans",
+    "content": "",
+    "tags": [
+      "planning",
+      "workflow",
+      "implementation plan"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "xlsx",
+    "content": "",
+    "tags": [
+      "excel",
+      "spreadsheets",
+      "data analysis"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "youtube-transcript",
+    "content": "",
+    "tags": [
+      "youtube",
+      "transcript",
+      "captions"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Brainstorming Skill",
+    "content": "",
+    "tags": [
+      "architecture",
+      "workflow",
+      "design"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Sequential Thinking",
+    "content": "",
+    "tags": [
+      "reasoning",
+      "planning",
+      "mcp"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "YouTube Video Downloader",
+    "content": "",
+    "tags": [
+      "automation",
+      "media-processing",
+      "python"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Google Workspace CLI (gog)",
+    "content": "",
+    "tags": [
+      "google-workspace",
+      "cli",
+      "automation"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Travel Planner",
+    "content": "",
+    "tags": [
+      "travel",
+      "itinerary",
+      "planning"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "PMBOK Project Management Methodology",
+    "content": "",
+    "tags": [
+      "project management",
+      "pmbok",
+      "pmp"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "OpenSpec Onboarding Guide",
+    "content": "",
+    "tags": [
+      "openspec",
+      "workflow",
+      "onboarding"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Deep Research for VCV Rack",
+    "content": "",
+    "tags": [
+      "vcv-rack",
+      "dsp",
+      "research"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Ultrawork Execution Engine",
+    "content": "",
+    "tags": [
+      "orchestration",
+      "parallelism",
+      "multi-agent"
+    ],
+    "isCustom": false
+  },
+  {
+    "name": "Account Reconciliation",
+    "content": "",
+    "tags": [
+      "accounting",
+      "finance",
+      "reconciliation"
+    ],
+    "isCustom": false
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "builds": [{ "src": "server/main.py", "use": "@vercel/python" }],
+  "routes": [
+    { "src": "/static/(.*)", "dest": "server/static/$1" },
+    { "src": "/(.*)", "dest": "server/main.py" }
+  ],
+  "env": {
+    "JWT_SECRET": "change-this-for-production",
+    "PLATFORM_TOKEN": "change-this-for-production"
+  }
+}

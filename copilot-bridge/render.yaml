@@ -1,0 +1,17 @@
+# Render.com — One-click deploy
+services:
+  - type: web
+    name: copilot-bridge
+    runtime: docker
+    dockerfilePath: ./server/Dockerfile
+    dockerContext: ./server
+    plan: free
+    envVars:
+      - key: JWT_SECRET
+        generateValue: true
+      - key: PLATFORM_TOKEN
+        generateValue: true
+      - key: DATABASE_URL
+        value: sqlite+aiosqlite:///data/bridge.db
+      - key: PORT
+        value: "8000"

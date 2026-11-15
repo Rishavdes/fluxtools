@@ -1,0 +1,28 @@
+{
+  "name": "fluxtools-copilot-sdk",
+  "version": "1.0.1",
+  "description": "The official SDK for FluxTools Copilot Bridge - easily integrate GitHub Copilot into your applications.",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fluxtools/copilot-bridge-sdk"
+  },
+  "keywords": [
+    "copilot",
+    "ai",
+    "openai",
+    "bridge",
+    "fluxtools",
+    "llm",
+    "gpt-4o"
+  ],
+  "author": "FluxTools",
+  "license": "MIT",
+  "dependencies": {
+    "openai": "^4.0.0"
+  }
+}

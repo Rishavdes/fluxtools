@@ -1,0 +1,12 @@
+# Copilot Bridge
+.env
+*.db
+*.db-journal
+__pycache__/
+*.pyc
+.venv/
+venv/
+copilot_tokens/
+data/
+.vscode/
+.DS_Store
